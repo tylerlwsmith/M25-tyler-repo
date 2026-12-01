@@ -5,7 +5,7 @@ MecanumRobot robot(4, 3, 6, 5, 10, 9, 12, 11);
 
 void setup() {
   robot.begin();
-  robot.serTurnTime(875);
+  robot.setTurnTime(875);
 }
 
 void loop() {
